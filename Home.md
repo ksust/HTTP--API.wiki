@@ -1,1 +1,3 @@
 Welcome to the HTTP--API wiki!
+
+[HTTP API for IRQQ 说明文档](https://github.com/ksust/HTTP--API/wiki/HTTP-API-for-IRQQ-%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3)
