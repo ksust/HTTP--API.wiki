@@ -311,6 +311,10 @@ $IR=new IRSDK("http://插件所在服务器IP:监听端口");
 $IR->sendPrivateMsg('接收者QQ','Hello word!');
 //即可实现主动发送QQ消息
 ```````
-
+## 自定义标签说明（卡片，注意标签中不要出现空格或换行）
+**标签 功能**
+* [ksust,music:name=歌曲名]   多选音乐卡片，传入歌名
+* [ksust,link:url=链接网址,title=标题文字,content=内容文字,pic=图片链接]   简单图文连接 
+* [ksust,link2:url=链接网址,title=标题文字,content=内容文字,pic=图片链接,bcontent=内容2文字,bpic=大图链接]   简单图文，加大图和长文本
 
 ### **交流群 537419179（校园在线-开发群）**
