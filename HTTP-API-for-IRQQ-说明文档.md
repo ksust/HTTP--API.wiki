@@ -48,7 +48,8 @@ _注：静态功能交互中变量大驼峰法命名（首字母大写）_
 _注：按函数头注释描述_
 ```````
 **
-     * IRSDK constructor.选择传入参数
+/**
+     * IRSDK constructor. 构造函数，必须调用
      * @param null $URL 推送地址及端口
      * @param null $serverKey 验证key
      * @param null $serverSecret 验证secret
@@ -56,6 +57,188 @@ _注：按函数头注释描述_
      */
     public function __construct($URL=null,$serverKey=null,$serverSecret=null,$serverVerfy=null)
 ```````
+```````
+/**
+     * 获取陌生人信息
+     * @param $QQ
+     * @return mixed  返回包含 Old Name Gender
+     */
+    public function getStrangerInfo($QQ)
+```````
+```````
+ /**
+     * @param $QQ
+     * @return mixed
+     */
+    public function getLoginQQ()
+```````
+```````
+  /**
+     * @return mixed  直接返回群列表数组
+     */
+    public function getGroupList()
+```````
+```````
+ /**
+     * @return mixed
+     */
+    public function getFriendList()
+```````
+```````
+/**
+     * @param $groupid
+     * @return mixed
+     */
+    public function getGroupMemberList
+```````
+```````
+ /**
+     * 获取群公告
+     * @param $groupid
+     * @return mixed
+     */
+    public function getGroupNotice($groupid)
+```````
+```````
+/**
+     * 发送私聊消息
+     * @param $QQ
+     * @param $Msg
+     * @param int $type 消息类型 1普通消息，2 XML消息，3 JSON消息
+     * @param int $subtype  type=1：气泡ID，默认-1。type=2：xml消息子类型 ，0为基本（默认），2为点歌。type=3：JSON消息发送方式，1为普通（默认），2为匿名
+     * @return mixed
+     */
+    public function sendPrivateMsg($QQ,$Msg,$type=1,$subtype=-1)
+```````
+```````
+ /**
+     * 发送群消息
+     * @param $Group
+     * @param $Msg
+     * @param int $type 消息类型 1普通消息，2 XML消息，3 JSON消息
+     * @param int $subtype type=1：气泡ID，默认-1。type=2：xml消息子类型 ，0为基本（默认），2为点歌。type=3：JSON消息发送方式，1为普通（默认），2为匿名
+     * @return mixed
+     */
+    public function sendGroupMsg($Group,$Msg,$type=1,$subtype=-1)
+```````
+```````
+  /**
+     * @param $Discuss
+     * @param $Msg
+     * @param int $type 消息类型 1普通消息，2 XML消息，3 JSON消息
+     * @param int $subtype type=1：气泡ID，默认-1。type=2：xml消息子类型 ，0为基本（默认），2为点歌。type=3：JSON消息发送方式，1为普通（默认），2为匿名
+     * @return mixed
+     */
+    public function sendDiscussMsg($Discuss,$Msg,$type=1,$subtype=-1)
+```````
+```````
+/**
+     * 发送窗口抖动
+     * @param $QQ
+     * @return mixed 失败返回-1
+     */
+    public function sendShake($QQ)
+```````
+```````
+ /**
+     * 向QQ点赞
+     * @param $QQ
+     * @return mixed
+     */
+    public function sendLike($QQ,$count=1)
+```````
+```````
+ /**
+     * 退群
+     * @param $Group
+     * @return mixed 失败返回-1
+     */
+    public function setGroupQuit($Group)
+```````
+```````
+
+    /**
+     * 申请加群
+     * @param $Group
+     * @param string $Msg
+     * @return mixed 失败返回-1
+     */
+    public function setGroupJoin($Group,$Msg='加群理由')
+```````
+```````
+ /**
+     * @param $Group
+     * @param null $QQ 为空时表示全群禁言
+     * @param int $time 为0时表示解除禁言 单位秒，至少10秒
+     * @return mixed 失败返回-1
+     */
+    public function setGroupBan($Group,$QQ=null,$time=10)
+```````
+```````
+ /**
+     * 设置踢人
+     * @param $Group
+     * @param $QQ
+     * @param bool $neverIn 为真时不允许申请加入
+     * @return mixed 失败返回-1
+     */
+    public function setGroupKick($Group,$QQ,$neverIn=false)
+```````
+```````
+ /**
+     * 设置群名片
+     * @param $Group
+     * @param $QQ
+     * @param null $card
+     * @return mixed 失败返回-1
+     */
+    public function setGroupCard($Group,$QQ,$card=null)
+```````
+```````
+ /**
+     * 设置群管理员
+     * @param $Group
+     * @param $QQ
+     * @param bool $become true设置，false 取消
+     * @return mixed 失败返回-1
+     */
+    public function setGroupAdmin($Group,$QQ,$become=false) 
+```````
+```````
+
+    /**
+     * 入群请求处理
+     * @param $Group
+     * @param $QQ
+     * @param $inType
+     * @param bool $agree
+     * @param null $Msg 拒绝时的理由
+     * @return mixed 失败返回-1
+     */
+    public function setGroupRequest($Group,$QQ,$inType,$agree=true,$Msg=null)
+```````
+```````
+  /**
+     * 发群公告
+     * @param $Group
+     * @param $title
+     * @param $content
+     * @return mixed 失败返回-1
+     */
+    public function setGroupNotice($Group,$title,$content)
+```````
+```````
+  /**
+     * 发群作业
+     * @param $Group
+     * @param $homeworkName
+     * @param $title
+     * @param $content
+     * @return mixed 失败返回-1
+     */
+    public function setGroupHomework($Group,$homeworkName,$title,$content)
+```````
+
 
 
 
