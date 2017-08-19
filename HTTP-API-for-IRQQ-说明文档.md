@@ -1,5 +1,5 @@
 Welcome to the HTTP--API wiki!
-**# 静态功能（插件向接口提交信息并接收返回值处理）**
+# **静态功能（插件向接口提交信息并接收返回值处理）**
 ## 插件向接口提交信息数据类型：（JSON）
 ### [查看Type详细说明](#%E6%8F%92%E4%BB%B6%E5%90%91%E6%8E%A5%E5%8F%A3%E6%8F%90%E4%BA%A4%E6%95%B0%E6%8D%AEtype%E5%8F%8Asubtype)
 ```````
@@ -43,10 +43,10 @@ Welcome to the HTTP--API wiki!
 }
 ```````
 
-# 动态功能
+# **动态功能
 
 
-# 数据类型
+# **数据类型
 ## 插件向接口提交数据Type及SubType
 
 Type 说明 其子消息类型(SubType，没说明默认为空)
