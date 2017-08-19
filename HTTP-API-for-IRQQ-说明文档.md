@@ -1,6 +1,6 @@
 #                             HTTP API for IRQQ 说明文档
 # **静态功能（插件向接口提交并接收返回处理）**
-注：静态功能交互中变量大驼峰法命名（首字母大写）
+_注：静态功能交互中变量大驼峰法命名（首字母大写）_
 ## 插件向接口提交信息数据类型：（JSON）
 ### [查看Type详细说明](#%E6%8F%92%E4%BB%B6%E5%90%91%E6%8E%A5%E5%8F%A3%E6%8F%90%E4%BA%A4%E6%95%B0%E6%8D%AEtype%E5%8F%8Asubtype)
 ```````
@@ -45,6 +45,18 @@
 ```````
 
 # **动态功能**
+_注：按函数头注释描述_
+```````
+**
+     * IRSDK constructor.选择传入参数
+     * @param null $URL 推送地址及端口
+     * @param null $serverKey 验证key
+     * @param null $serverSecret 验证secret
+     * @param null $serverVerfy 是否开启验证
+     */
+    public function __construct($URL=null,$serverKey=null,$serverSecret=null,$serverVerfy=null)
+```````
+
 
 
 # **数据类型**
