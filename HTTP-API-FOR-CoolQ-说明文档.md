@@ -101,6 +101,14 @@ _注：按函数头注释描述，部分兼容功能无法使用，后期修复_
     public function getGroupNotice($groupid)
 ```````
 ```````
+ /**
+     * 获取收取图片信息
+     * @param $imageFile  即[CQ:image,file=04AE5073B45B24AAC93841D010603049.jpg]中的04AE5073B45B24AAC93841D010603049.jpg
+     * @return mixed json['url'=>,'width'=>,...]
+     */
+    public function getImageInfo($imageFile)
+```````
+```````
 /**
      * 发送私聊消息
      * @param $QQ
