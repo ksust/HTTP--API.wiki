@@ -5,7 +5,7 @@ _注：一般情况下你可使用HTTPSDK来进行消息解析及发送，另外
 ## HTTPSDK：HTTPSDK.php
 你可直接使用本插件进行提交消息的解析，以及处理等。以下将给出在PHP环境下接收端的Demo：
 ```````
-include 'HTTPSDK.php';
+    include 'HTTPSDK.php';
     $sdk=new HTTPSDK();//获取操作对象并解析HTTP-API提交的消息
     $msg=$sdk->getMsg();//获取传来的消息（array），详细请看数据结构
     if($msg['Type']==HTTPSDK::$TYPE_FRIEND) {
@@ -15,7 +15,7 @@ include 'HTTPSDK.php';
     echo $sdk->returnJsonString();//最终返回，一定要输出
 
 ```````
-
+### 以下列出HTTPSDK的方法
 
 
 # **主动推送功能**
