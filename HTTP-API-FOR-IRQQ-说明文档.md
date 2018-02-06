@@ -210,7 +210,7 @@ _注：你可使用主动推送功能进行消息推送_
 你可直接使用本插件进行提交消息的解析，以及处理等。以下将给出在PHP环境下接收端的Demo：
 ```````
 //插件推送端口为8888，且与本demo同主机
-include "HTTPSDKPush.php";
+    include "HTTPSDKPush.php";
     $sdk=new HTTPSDKPush('http://127.0.0.1:8888');
     $sdk->sendPrivateMsg('QQ号','一个XML标签：[ksust,link:title=标题,content=内容]');//向QQ发送消息，消息中包含XML标签的简化
     var_dump($sdk->getGroupList());//获取群列表
@@ -219,5 +219,6 @@ include "HTTPSDKPush.php";
 
 
 # **附录**
+##提交返回-数据结构
 
 # **相关Demo**
