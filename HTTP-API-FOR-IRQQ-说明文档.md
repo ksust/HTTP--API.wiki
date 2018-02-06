@@ -16,6 +16,192 @@ _注：一般情况下你可使用HTTPSDK来进行消息解析及发送，另外
 
 ```````
 ### 以下列出HTTPSDK的方法
+```````
+ /**
+     * 发送私聊消息
+     * @param $QQ
+     * @param $Msg
+     * @param int $structureType 消息结构类型 0普通消息，1 XML消息，2 JSON消息
+     * @param int $subType  XML、JSON消息发送方式下：0为普通（默认），1为匿名（需要群开启）
+     * @return $this
+     */
+    public function sendPrivateMsg($qq,$msg,$structureType=0,$subType=0)
+```````
+```````
+ /**
+     * 发送群消息
+     * @param $QQ
+     * @param $Msg
+     * @param int $structureType 消息结构类型 0普通消息，1 XML消息，2 JSON消息
+     * @param int $subType  XML、JSON消息发送方式下：0为普通（默认），1为匿名（需要群开启）
+     * @return $this
+     */
+    public function sendGroupMsg($group,$msg,$structureType=0,$subType=0)
+```````
+```````
+ /**
+     * 发送讨论组消息
+     * @param $QQ
+     * @param $Msg
+     * @param int $structureType 消息结构类型 0普通消息，1 XML消息，2 JSON消息
+     * @param int $subType  XML、JSON消息发送方式下：0为普通（默认），1为匿名（需要群开启）
+     * @return $this
+     */
+    public function sendDiscussMsg($discuss,$msg,$structureType=0,$subType=0)
+```````
+```````
+ /**
+     * 向QQ点赞
+     * @param $QQ
+     * @param $count int 默认为1，作为消息的 Msg项
+     * @return $this
+     */
+    public function sendLike($qq,$count=1)
+```````
+```````
+ /**
+     * 窗口抖动
+     * @param $qq
+     * @return HTTPSDK
+     */
+    public function sendShake($qq)
+```````
+```````
+  /**
+     * 群禁言（管理）
+     * @param $group string 群号
+     * @param $qq string 禁言QQ，为空则禁言全群
+     * @param $time int 禁言时间，单位秒，至少10秒。0为解除禁言
+     * @return HTTPSDK
+     */
+    public function setGroupBan($group,$qq='',$time=10)
+```````
+```````
+ /**
+     * 主动退群
+     * @param $group
+     * @return HTTPSDK
+     */
+    public function setGroupQuit($group)
+```````
+```````
+ /**
+     * 踢人（管理）
+     * @param $group  string
+     * @param $qq string
+     * @param bool $neverIn 是否不允许再加群
+     * @return HTTPSDK
+     */
+    public function setGroupKick($group,$qq,$neverIn=false)
+```````
+```````
+  /**
+     * 设置群名片
+     * @param $group
+     * @param $qq
+     * @param string $card
+     * @return HTTPSDK
+     */
+    public function setGroupCard($group,$qq,$card='')
+```````
+```````
+ /**
+     * 设置管理员（群主）
+     * @param $Group
+     * @param $QQ
+     * @param bool $become true为设置，false为取消
+     * @return HTTPSDK
+     */
+    public function setGroupAdmin($group,$qq,$become=false) 
+```````
+```````
+ /**
+     * 处理加群事件，是否同意
+     * @param $group
+     * @param $qq
+     * @param bool $agree 是否同意加群
+     * @param int $type 213请求入群  214我被邀请加入某群  215某人被邀请加入群 。为0则不管哪种
+     * @param string $msg 消息，当拒绝时发送的消息
+     * @return HTTPSDK
+     */
+    public function handleGroupIn($group,$qq,$agree=true,$type=0,$msg='')
+```````
+```````
+  /**
+     * 是否同意被加好友
+     * @param $qq string
+     * @param bool $agree 是否同意
+     * @param string $msg 附加消息
+     * @return HTTPSDK
+     */
+    public function handleFriendAdd($qq,$agree=true,$msg='')
+```````
+```````
+ /**
+     * 发群公告（管理）
+     * @param $group string
+     * @param $title string 内容
+     * @param $content string 信息
+     * @return HTTPSDK
+     */
+    public function addGroupNotice($group,$title,$content)
+```````
+```````
+ /**
+     * 发群作业（管理）。注意作业名和标题中不能含有#号
+     * @param $group
+     * @param $homeworkName  string 作业名
+     * @param $title string  标题
+     * @param $content string 内容
+     * @return HTTPSDK
+     */
+    public function addGroupHomework($group,$homeworkName,$title,$content)
+```````
+```````
+/**
+     * 获取陌生人信息
+     * @param $qq string
+     * @return HTTPSDK
+     */
+    public function getStrangerInfo($qq)
+```````
+```````
+ /**
+     * 获取当前登陆的QQ
+     * @return HTTPSDK
+     */
+    public function getLoginQQ()
+```````
+```````
+ /**
+     * 获取当前QQ群列表
+     * @return HTTPSDK
+     */
+    public function getGroupList()
+```````
+```````
+  /**
+     * 获取当前登陆QQ好友列表
+     * @return HTTPSDK
+     */
+    public function getFriendList()
+```````
+```````
+  /**
+     * 获取指定群群成员列表
+     * @param $groupid
+     * @return HTTPSDK
+     */
+    public function getGroupMemberList($groupid)
+```````
+```````
+ /**
+     * 获取群公告
+     * @param $groupid
+     * @return HTTPSDK
+     */
+    public function getGroupNotice($groupid)
+```````
 
 
 # **主动推送功能**
