@@ -360,7 +360,42 @@ _注：你可使用主动推送功能进行消息推送_
 #### 2.到 [对接管理平台](http://work.ksust.com) 免费获取授权码并在网页上添加相应功能
 #### 3.到HTTP-API 设置授权码并开启服务。
 #### 4.好了，你可以不用管插件了，以后管理插件都在这个网站上了
+### IRQQ标签（可能会影响其他平台兼容性）
+* 对象昵称：[ObjName]    应确保发送消息中包含IRC_触发对象_主动
+* 对象QQ：[ObjQQ]        对象QQ号码
+* 对象头像：[DisPic]     触发对象的头像
+* 时间：[Time]           表示当前时间，例：2017年1月1日18时00分00秒
+* 数字时间：[NumTime]    取时分两位数字时间，例：18:00
+* 时间段：[TimePer]      例：凌晨、黎明、早上、中午、下午、傍晚、晚上
+* 换行符：[\n]           换行
+* 星期：[Week]           表示当前日期星期几
+* 群名：[GName]          当前消息来源群名
+* 群号：[GNum]           当前消息来源群号
+* 机器人昵称：[RName]    机器人的昵称
+* 机器人QQ：[RQQ]        机器人号码
+* 农历：[LunC]           例如：五月初五
+* 随机数：[1,300]        快速取随机数
+* 随机Face表情：[RFace]  QQ小黄豆表情
+* 信息分段发送：[Next]    将一条消息分作两次发送
+* 艾特全体：[IR:at=all]   艾特全体成员，当然必须是管理员
+* 艾特码： 艾特全群：[IR:at=全体人员]
+* 艾特个人：[IR:at=QQ] 如：[IR:at=123456]
+* 表情码： [FaceX.gif]（将X替换为1-213）‘此处应注意大小写
+* 表情代码详情请见http://doc.irqq.me/，如：[Face1.gif]
+* 颜表情：[emoji=表情代码]   具体代码请发送颜表情给机器人查看
+* 图片发送：[IR:pic=图片路径或地址]   或者 直接发送框架收到的图片GUID
+* 图片发送也可用GUID：[IR:pic={xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx}.jpg]  这样的格式
+* 秀图发送[IR:ShowPic=图片路径或地址,type=秀图特效]  秀图特效可参考常量，或 0 1 2 3 4 5 代替    （Pro可用）
+* 秀图发送也可用GUID：[IR:ShowPic={xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx}.jpg,type=秀图特效]   这样的格式    （Pro可用）
+* 语音发送：[IR:Voi={xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx}.amr]
 
+### 本插件标签（发消息时直接使用）
+#### 标签 功能
+* [ksust,music:name=歌曲名] 多选音乐卡片，传入歌名
+* [ksust,link:url=链接网址,title=标题文字,content=内容文字,pic=图片链接] 简单图文连接
+* [ksust,link2:url=链接网址,title=标题文字,content=内容文字,pic=图片链接,bcontent=内容2文字,bpic=大图链接] 简单图文，加大图和长文本
+* [ksust,at:qq=#qq] 统一标签，艾特某人。qq=all 或 qq=QQ号码。可跨平台兼容
+* [ksust,image:pic=图片地址] CQ、IRQQ统一网络图片标签，pic为网络图片地址，可跨平台兼容
 # **高级功能**
 ## 关于定时任务
 类似提交返回，不同的是定时任务不会给你携带POST消息。其所接受到的数据同提交返回交给插件处理。可用于主动推送等
